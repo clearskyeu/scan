@@ -4,7 +4,7 @@ target = "192.168.3.1"
 
 ports = [21, 22, 80, 443, 3306, 8080]
 
-print(f" scannig ports {target}...")
+print(f" ...scannig ports {target}...")
 
 for port in ports:  
     s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
